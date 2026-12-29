@@ -1,0 +1,266 @@
+{
+ "coordinacion": "gerardo.silvao@umayor.cl",
+ "temas": [
+  {
+   "codigo": "T001",
+   "estado": "Disponible",
+   "titulo": "Pronóstico de demanda eléctrica en un campus universitario",
+   "area": "Energía y sustentabilidad",
+   "contexto": "Los edificios de un campus concentran su consumo eléctrico en pocas horas del día. Hoy la operación reacciona a esos peaks cuando ya ocurrieron.\nAnticiparlos permitiría desplazar consumos y reducir el costo de la energía.",
+   "objetivo": "Desarrollar un modelo que pronostique la demanda eléctrica horaria con 24 horas de anticipación.",
+   "resultados": "Modelo validado con datos históricos, comparación con un método de referencia y recomendaciones de operación.",
+   "previos": "Estadística y programación básica en Python.",
+   "ofrece": "Datos horarios simulados y reuniones semanales.",
+   "profesor": "Carolina Valdés Ficticia",
+   "correo": "carolina.valdes@example.com",
+   "tags": [
+    "Investigación"
+   ],
+   "carreras": [
+    "Ingeniería Civil Industrial",
+    "Ingeniería en Ciencia de Datos"
+   ]
+  },
+  {
+   "codigo": "T002",
+   "estado": "Disponible",
+   "titulo": "Dimensionamiento de paneles solares con almacenamiento para una pyme",
+   "area": "Energía y sustentabilidad",
+   "contexto": "Muchas pymes evalúan instalar paneles solares sin saber si les conviene agregar baterías. La respuesta depende de su perfil de consumo, la tarifa y la inversión.",
+   "objetivo": "Determinar la capacidad fotovoltaica y de almacenamiento que minimiza el costo total de energía de una pyme.",
+   "resultados": "Modelo de dimensionamiento, análisis de sensibilidad y evaluación económica.",
+   "previos": "Evaluación de proyectos y optimización.",
+   "ofrece": "Perfiles de consumo de ejemplo.",
+   "profesor": "Matías Rojas Ficticio",
+   "correo": "matias.rojas@example.com",
+   "tags": [],
+   "carreras": [
+    "Ingeniería Civil Industrial",
+    "Ingeniería Civil Electrónica"
+   ]
+  },
+  {
+   "codigo": "T003",
+   "estado": "Disponible",
+   "titulo": "Detección temprana de deserción en cursos de primer año",
+   "area": "Datos e inteligencia artificial",
+   "contexto": "La deserción suele detectarse cuando el estudiante ya dejó de asistir. Las señales tempranas, como entregas atrasadas o baja participación, están dispersas en varios sistemas.",
+   "objetivo": "Construir un modelo interpretable que identifique estudiantes en riesgo durante las primeras seis semanas.",
+   "resultados": "Modelo evaluado, análisis de sesgos y propuesta de tablero para tutores.",
+   "previos": "Estadística y aprendizaje automático introductorio.",
+   "ofrece": "Conjunto de datos sintético y anonimizado.",
+   "profesor": "Elena Soto Ficticia",
+   "correo": "elena.soto@example.com",
+   "tags": [
+    "Interdisciplinario",
+    "Investigación"
+   ],
+   "carreras": [
+    "Ingeniería en Ciencia de Datos",
+    "Ingeniería Civil en Computación e Informática"
+   ]
+  },
+  {
+   "codigo": "T004",
+   "estado": "Asignado",
+   "titulo": "Clasificación automática de reclamos ciudadanos",
+   "area": "Datos e inteligencia artificial",
+   "contexto": "Los municipios reciben reclamos escritos en lenguaje libre. Una persona debe leer cada uno para derivarlo, lo que retrasa la respuesta.",
+   "objetivo": "Diseñar un clasificador de texto que derive reclamos a la unidad municipal correspondiente.",
+   "resultados": "Prototipo funcional y evaluación de desempeño por categoría.",
+   "previos": "Programación en Python.",
+   "ofrece": "Textos de ejemplo etiquetados.",
+   "profesor": "Elena Soto Ficticia",
+   "correo": "elena.soto@example.com",
+   "tags": [],
+   "carreras": [
+    "Ingeniería Civil en Computación e Informática",
+    "Ingeniería en Ciencia de Datos"
+   ]
+  },
+  {
+   "codigo": "T005",
+   "estado": "Disponible",
+   "titulo": "Ruteo de vehículos para reparto de última milla",
+   "area": "Optimización y logística",
+   "contexto": "El reparto domiciliario concentra una parte importante del costo logístico. Planificar rutas a mano genera viajes largos y entregas fuera de horario.",
+   "objetivo": "Formular y resolver un problema de ruteo con ventanas de tiempo para una empresa de reparto.",
+   "resultados": "Modelo matemático, heurística de solución y comparación con la planificación manual.",
+   "previos": "Investigación de operaciones.",
+   "ofrece": "Instancias de prueba y apoyo en modelamiento.",
+   "profesor": "Carolina Valdés Ficticia",
+   "correo": "carolina.valdes@example.com",
+   "tags": [],
+   "carreras": [
+    "Ingeniería Civil Industrial"
+   ]
+  },
+  {
+   "codigo": "T006",
+   "estado": "Disponible",
+   "titulo": "Programación de turnos en una sala de urgencia",
+   "area": "Optimización y logística",
+   "contexto": "Los turnos se definen con planillas que no consideran la demanda por hora ni la carga de trabajo. Esto produce esperas y descansos insuficientes.",
+   "objetivo": "Proponer un modelo de asignación de turnos que equilibre cobertura, costo y descanso del personal.",
+   "resultados": "Modelo de optimización y análisis de escenarios de demanda.",
+   "previos": "Programación lineal entera.",
+   "ofrece": "",
+   "profesor": "Matías Rojas Ficticio",
+   "correo": "matias.rojas@example.com",
+   "tags": [],
+   "carreras": [
+    "Ingeniería Civil Industrial",
+    "Ingeniería en Ciencia de Datos"
+   ]
+  },
+  {
+   "codigo": "T007",
+   "estado": "Disponible",
+   "titulo": "Red de sensores de bajo costo para calidad del aire interior",
+   "area": "Automatización y electrónica",
+   "contexto": "La ventilación de las salas de clases rara vez se mide. Los equipos comerciales son caros y no permiten cubrir muchos espacios a la vez.",
+   "objetivo": "Desarrollar una red de sensores de bajo costo que mida y transmita la calidad del aire en salas de clases.",
+   "resultados": "Prototipo calibrado, plataforma de visualización y protocolo de medición.",
+   "previos": "Microcontroladores y electrónica básica.",
+   "ofrece": "Acceso a laboratorio y componentes.",
+   "profesor": "Tomás Pizarro Ficticio",
+   "correo": "tomas.pizarro@example.com",
+   "tags": [
+    "Interdisciplinario"
+   ],
+   "carreras": [
+    "Ingeniería Civil Electrónica",
+    "Ingeniería Civil en Computación e Informática"
+   ]
+  },
+  {
+   "codigo": "T008",
+   "estado": "Asignado",
+   "titulo": "Monitoreo de vibraciones para mantenimiento predictivo",
+   "area": "Automatización y electrónica",
+   "contexto": "Las fallas de motores detienen líneas completas de producción. Las vibraciones cambian antes de la falla, pero pocas plantas las registran de forma continua.",
+   "objetivo": "Implementar un sistema que detecte condiciones anómalas en motores a partir de sus vibraciones.",
+   "resultados": "Sistema de adquisición, algoritmo de detección y validación en banco de pruebas.",
+   "previos": "Procesamiento de señales.",
+   "ofrece": "Banco de pruebas.",
+   "profesor": "Tomás Pizarro Ficticio",
+   "correo": "tomas.pizarro@example.com",
+   "tags": [],
+   "carreras": [
+    "Ingeniería Civil Electrónica",
+    "Ingeniería Civil Industrial"
+   ]
+  },
+  {
+   "codigo": "T009",
+   "estado": "Disponible",
+   "titulo": "Optimización del transporte de mineral con camiones autónomos",
+   "area": "Minería y materiales",
+   "contexto": "La asignación de camiones a palas define gran parte de la productividad de una mina a cielo abierto. La operación autónoma permite decidir en tiempo real.",
+   "objetivo": "Evaluar mediante simulación distintas políticas de despacho de camiones autónomos.",
+   "resultados": "Modelo de simulación y comparación de políticas según productividad y consumo.",
+   "previos": "Simulación de eventos discretos.",
+   "ofrece": "Parámetros de operación de una mina ficticia.",
+   "profesor": "Matías Rojas Ficticio",
+   "correo": "matias.rojas@example.com",
+   "tags": [],
+   "carreras": [
+    "Ingeniería Civil en Minas",
+    "Ingeniería Civil Industrial"
+   ]
+  },
+  {
+   "codigo": "T010",
+   "estado": "Disponible",
+   "titulo": "Reutilización de relaves en materiales de construcción",
+   "area": "Minería y materiales",
+   "contexto": "Los depósitos de relaves ocupan grandes superficies y requieren control permanente. Parte de ese material podría reemplazar áridos en productos de construcción.",
+   "objetivo": "Evaluar la factibilidad técnica y económica de usar relaves en la fabricación de bloques.",
+   "resultados": "Diseño de mezclas, resultados de ensayos y evaluación económica preliminar.",
+   "previos": "Ciencia de materiales.",
+   "ofrece": "Acceso a laboratorio de materiales.",
+   "profesor": "Tomás Pizarro Ficticio",
+   "correo": "tomas.pizarro@example.com",
+   "tags": [
+    "Investigación"
+   ],
+   "carreras": [
+    "Ingeniería Civil en Minas"
+   ]
+  },
+  {
+   "codigo": "T011",
+   "estado": "Disponible",
+   "titulo": "Control de avance de obras con imágenes de dron",
+   "area": "Construcción e infraestructura",
+   "contexto": "El avance de una obra se informa con visitas y planillas, con errores y retrasos. Las imágenes aéreas permiten medirlo con mayor frecuencia.",
+   "objetivo": "Diseñar un procedimiento para estimar el avance de una obra a partir de imágenes de dron.",
+   "resultados": "Procedimiento documentado y comparación con el avance medido en terreno.",
+   "previos": "Planificación de obras.",
+   "ofrece": "Imágenes de ejemplo.",
+   "profesor": "Elena Soto Ficticia",
+   "correo": "elena.soto@example.com",
+   "tags": [],
+   "carreras": [
+    "Ingeniería Civil en Computación e Informática"
+   ]
+  },
+  {
+   "codigo": "T012",
+   "estado": "Disponible",
+   "titulo": "Diagnóstico de brechas de seguridad en proyectos de ingeniería",
+   "area": "Construcción e infraestructura",
+   "contexto": "Los proyectos de ingeniería registran incidentes, pero pocas veces analizan los patrones comunes entre ellos. Se pierden oportunidades de prevención.",
+   "objetivo": "Identificar factores recurrentes en incidentes de proyectos y proponer medidas priorizadas.",
+   "resultados": "Base de incidentes clasificada, análisis de factores y plan de medidas.",
+   "previos": "",
+   "ofrece": "Registros ficticios de incidentes.",
+   "profesor": "Carolina Valdés Ficticia",
+   "correo": "carolina.valdes@example.com",
+   "tags": [],
+   "carreras": [
+    "Todas las ingenierías"
+   ]
+  },
+  {
+   "codigo": "T013",
+   "estado": "Disponible",
+   "titulo": "Plataforma de arriendo de herramientas entre vecinos",
+   "area": "Optimización y logística",
+   "contexto": "Muchas herramientas domésticas se usan pocas veces al año y pasan guardadas el resto del tiempo. Compartirlas reduciría gastos, pero falta confianza y coordinación entre vecinos.",
+   "objetivo": "Validar un modelo de negocio para arrendar herramientas entre personas de una misma comuna.",
+   "resultados": "Entrevistas con usuarios, prototipo, modelo de negocio y evaluación económica.",
+   "previos": "Evaluación de proyectos.",
+   "ofrece": "Apoyo en la preparación de la postulación al fondo.",
+   "profesor": "Carolina Valdés Ficticia",
+   "correo": "carolina.valdes@example.com",
+   "tags": [
+    "Emprendimiento"
+   ],
+   "carreras": [
+    "Ingeniería Civil Industrial"
+   ]
+  },
+  {
+   "codigo": "T014",
+   "estado": "Disponible",
+   "titulo": "Medidor inteligente de consumo de agua para hogares",
+   "area": "Automatización y electrónica",
+   "contexto": "Las fugas domésticas suelen descubrirse cuando llega la cuenta del mes. Un medidor de bajo costo permitiría avisar el mismo día.",
+   "objetivo": "Desarrollar y validar comercialmente un dispositivo que detecte consumos anómalos de agua.",
+   "resultados": "Prototipo funcional, prueba con usuarios y plan de negocio.",
+   "previos": "Electrónica básica y evaluación de proyectos.",
+   "ofrece": "Acceso a laboratorio y componentes.",
+   "profesor": "Tomás Pizarro Ficticio",
+   "correo": "tomas.pizarro@example.com",
+   "tags": [
+    "Interdisciplinario",
+    "Emprendimiento"
+   ],
+   "carreras": [
+    "Ingeniería Civil Electrónica",
+    "Ingeniería Civil Industrial"
+   ]
+  }
+ ]
+}
